@@ -67,8 +67,8 @@
 <!-- PROJECTS:START -->
 | Project | Description | Tech |
 |---------|-------------|------|
+| [**Restore_System**](https://github.com/Fady2024/Restore_System) | Full-stack e-commerce platform built with ASP.NET Core 10, Clean Architecture, CQRS, and React. | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | [**OSC_Movies**](https://github.com/Fady2024/OSC_Movies) | 📦 Project | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| [**Restore_System**](https://github.com/Fady2024/Restore_System) | 📦 Project | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 | [**GamesStore**](https://github.com/Fady2024/GamesStore) | 📦 Project | ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=csharp&logoColor=white) |
 | [**Fireboy-And-Watergirl**](https://github.com/Fady2024/Fireboy-And-Watergirl) | 📦 Project | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
 | [**Ecommerce-app**](https://github.com/Fady2024/Ecommerce-app) | 📦 Project | ![Dart](https://img.shields.io/badge/-Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
